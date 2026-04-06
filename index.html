@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ShoppingList</title>
+</head>
+<body>
+  <div class="Container">
+     <div class="heading">
+          <h1>Shopping List</h1>
+     </div>
+        <div class="headingImage">
+           <img src="assets/shoppingCart.jpg" alt="shoppingCart">
+        </div>
+          <div class="input-selection">
+            <input type="text" id="itemName" placeholder="Item name...">
+            <input type="number" id="itemPrice" placeholder="Price...">
+            <button id="addBtn">Add to List</button>
+          </div>
+           <div id="shoppingListContainer"></div>
+            <div class="total-box">
+               <p>Items in cart: <span id="itemCount">0</span></p>
+               <h2>Grand Total: $<span id="totalPrice">0.00</span></h2>
+            </div>
+    
+  </div>
+    
+  <script src="main.js"></script>
+</body>
+</html>
