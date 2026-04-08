@@ -31,6 +31,18 @@ function saveAndRender() {
     if (itemCountDisplay) itemCountDisplay.innerText = shoppingList.length;
 }
 
+const clearBtn = document.getElementById('clearBtn');
+
+function clearList() {
+    
+    if (confirm("Are you sure you want to clear the entire list?")) {
+        shoppingList = []; 
+        saveAndRender();   
+    }
+}
+
+clearBtn.addEventListener('click', clearList);
+
 function addItem() {
     const name = itemInput.value.trim();
     const price = parseFloat(priceInput.value) || 0;

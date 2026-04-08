@@ -39,6 +39,22 @@ input {
     border-radius: 6px;
 }
 
+#clearBtn {
+    background-color: #6c757d; /* Gray color to distinguish from Add/Remove */
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    width: 100%; /* Makes it span the width of the container */
+}
+
+#clearBtn:hover {
+    background-color: #5a6268;
+}
+
 #addBtn {
     background-color: #28a745;
     color: white;
